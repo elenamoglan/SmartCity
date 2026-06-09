@@ -1,4 +1,4 @@
-# Smart City Issue Reporting System
+# Smart City Issue Reporting System - "SmarTimis"
 
 A comprehensive web application designed to empower citizens to report urban issues (such as potholes, broken streetlights, or sanitation problems) and enable city administrators to track and manage these reports efficiently.
 
